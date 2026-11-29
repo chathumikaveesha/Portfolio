@@ -183,8 +183,8 @@ function initModal() {
 
 // Direct Background CV Downloader (Downloads the exact ATS CV without page redirection)
 function initCvDownload() {
-  const localCvUrl = "assets/Chathumi_Kaveesha_UX_UI_ATS_CV.pdf";
-  const filename = "Chathumi_Kaveesha_UX_UI_ATS_CV.pdf";
+  const localCvUrl = "assets/Chathumi_Jayawardhana_CV.pdf";
+  const filename = "Chathumi_Jayawardhana_CV.pdf";
 
   const triggerButtons = [
     document.getElementById("downloadCvBtn"),
